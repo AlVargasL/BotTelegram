@@ -1,0 +1,23 @@
+# Credenciales locales del bot (NUNCA subir a GitHub)
+token.txt
+credenciales.txt
+*.env
+.env
+
+# Compilados de Java y Maven (Spring Boot y Bot)
+target/
+*.jar
+*.war
+*.class
+
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+
+# Carpetas de editores e IDEs
+.idea/
+*.iml
+.vscode/
+
+# Archivos ocultos de macOS
+.DS_Store
